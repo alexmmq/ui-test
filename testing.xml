@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="UI Autotests Suite" parallel="false">
+    <test name="Web Tests - DuckDuckGo">
+        <classes>
+            <class name="autotests.web.tests.DuckDuckGoWebTests"/>
+        </classes>
+    </test>
+
+    <test name="Mobile Tests - Wikipedia">
+        <classes>
+            <class name="autotests.mobile.tests.WikipediaMobileTests"/>
+        </classes>
+    </test>
+</suite>

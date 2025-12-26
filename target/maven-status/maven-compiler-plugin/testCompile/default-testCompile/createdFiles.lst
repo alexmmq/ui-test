@@ -1,0 +1,15 @@
+autotests/web/tests/DuckDuckGoWebTests.class
+autotests/web/pages/BaseWebPage.class
+autotests/mobile/screens/SearchScreen.class
+autotests/utils/Waiters.class
+autotests/mobile/tests/BaseMobileTest.class
+autotests/web/pages/DdgResultsPage.class
+autotests/config/TestConfig.class
+autotests/mobile/screens/BaseMobileScreen.class
+autotests/mobile/screens/FeedScreen.class
+autotests/web/pages/DdgHomePage.class
+autotests/utils/DriverFactory.class
+autotests/mobile/tests/WikipediaMobileTests.class
+autotests/web/tests/BaseWebTest.class
+autotests/mobile/screens/OnboardingScreen.class
+autotests/mobile/screens/ArticleScreen.class

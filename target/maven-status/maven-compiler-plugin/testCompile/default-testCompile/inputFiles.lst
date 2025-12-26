@@ -1,0 +1,15 @@
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/config/TestConfig.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/mobile/screens/ArticleScreen.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/mobile/screens/BaseMobileScreen.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/mobile/screens/FeedScreen.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/mobile/screens/OnboardingScreen.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/mobile/screens/SearchScreen.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/mobile/tests/BaseMobileTest.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/mobile/tests/WikipediaMobileTests.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/utils/DriverFactory.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/utils/Waiters.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/web/pages/BaseWebPage.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/web/pages/DdgHomePage.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/web/pages/DdgResultsPage.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/web/tests/BaseWebTest.java
+/home/aleks/Documents/DEV/University/testing/ui-test/src/test/java/autotests/web/tests/DuckDuckGoWebTests.java
